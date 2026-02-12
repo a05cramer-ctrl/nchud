@@ -684,6 +684,15 @@ function App() {
         >
           Buy on Pump.fun
         </a>
+        <a
+          href="https://x.com/nchud_dev"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="navbar-twitter"
+          title="Follow on X"
+        >
+          &#x1D54F;
+        </a>
       </nav>
 
       {/* HERO */}
