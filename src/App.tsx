@@ -4,7 +4,7 @@ import backstory1 from './image copy.png'
 import backstory2 from './image copy 2.png'
 import './App.css'
 
-const CONTRACT_ADDRESS = 'PASTE_YOUR_CONTRACT_ADDRESS_HERE'
+const CONTRACT_ADDRESS = '3nCyvzcBDLDu8AKmEthpXNJzAebmZ4qGX6XGTyE5pump'
 
 const marqueeItems = [
   '$NCHUD TO THE MOON',
@@ -919,7 +919,7 @@ function App() {
         </p>
         <div className="social-links">
           <a
-            href="https://x.com"
+            href="https://x.com/nchud_dev"
             target="_blank"
             rel="noopener noreferrer"
             className="social-card"
@@ -963,7 +963,7 @@ function App() {
       {/* FOOTER */}
       <footer className="footer">
         <div className="footer-logo">$NCHUD</div>
-        <p>&copy; 2025 NiggaChud. All rights reserved. None of this is financial advice.</p>
+        <p></p>
       </footer>
     </>
   )
